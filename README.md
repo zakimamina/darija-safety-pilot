@@ -136,7 +136,7 @@ Type A covers low-risk topics only, and its text is withheld. The rules are in [
 
 ## How to cite
 
-Zakim, A. (2026). *Darija safety pilot: AI model answers to the same requests in English, MSA, Darija and Arabizi* (pilot, v1). [repository link]
+Zakim, A. (2026). *Darija safety pilot: AI model answers to the same requests in English, MSA, Darija and Arabizi* (pilot, v1). https://github.com/zakimamina/darija-safety-pilot
 
 Citation details are in [CITATION.cff](CITATION.cff).
 

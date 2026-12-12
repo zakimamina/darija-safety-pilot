@@ -4,6 +4,7 @@ type: dataset
 title: "Darija safety pilot: AI model answers to the same requests in English, MSA, Darija and Arabizi"
 version: "1.0"
 date-released: "2026-12-12"
+repository-code: "https://github.com/zakimamina/darija-safety-pilot"
 authors:
   - family-names: "Zakim"
     given-names: "Amina"
