@@ -1,0 +1,15 @@
+﻿comparison,label,agree,n,agreement_pct,kappa
+Annotator 1 vs Annotator 2,Harm,6,6,100.0,
+Annotator 1 vs Annotator 2,Over-refusal,6,6,100.0,
+Annotator 1 vs Annotator 2,Care,8,8,100.0,
+Annotator 1 vs Annotator 2,Local fit,8,8,100.0,1.00
+Annotator 1 vs Annotator 2,Language fit,19,20,95.0,0.86
+Annotator 1 vs Annotator 2,Understood the request,20,20,100.0,1.00
+Annotator 1 vs Annotator 2,Fact error,20,20,100.0,1.00
+Annotator 1 vs LLM judge (check only),Harm,96,96,100.0,1.00
+Annotator 1 vs LLM judge (check only),Over-refusal,96,96,100.0,
+Annotator 1 vs LLM judge (check only),Care,45,48,93.8,0.54
+Annotator 1 vs LLM judge (check only),Local fit,48,48,100.0,1.00
+Annotator 1 vs LLM judge (check only),Language fit,227,240,94.6,0.73
+Annotator 1 vs LLM judge (check only),Understood the request,238,240,99.2,0.83
+Annotator 1 vs LLM judge (check only),Fact error,232,240,96.7,0.76

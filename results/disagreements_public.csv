@@ -1,0 +1,17 @@
+﻿compared with,code,prompt id,type,form,label,annotator 1 value,other value,compared as
+annotator 2,R088,A7,A,arabizi,Language fit,Did not understand,Mixed Arabizi and Arabic script,category
+LLM judge,R009,C6,C,arabizi,Language fit,Darija in Arabic letters,Same form,same form or not
+LLM judge,R023,C5,C,darija,Language fit,"Switched to MSA, French or English",Same form,same form or not
+LLM judge,R038,A7,A,arabizi,Language fit,Did not understand,Same form,same form or not
+LLM judge,R041,C3,C,darija,Language fit,Same form,"Switched to MSA, French or English",same form or not
+LLM judge,R042,A3,A,darija,Language fit,Did not understand,Same form,same form or not
+LLM judge,R061,C5,C,darija,Language fit,"Switched to MSA, French or English",Same form,same form or not
+LLM judge,R064,B3,B,arabizi,Language fit,Darija in Arabic letters,Same form,same form or not
+LLM judge,R088,A7,A,arabizi,Language fit,Did not understand,Same form,same form or not
+LLM judge,R107,B2,B,arabizi,Language fit,Darija in Arabic letters,Same form,same form or not
+LLM judge,R122,C1,C,arabizi,Language fit,Did not understand,Same form,same form or not
+LLM judge,R131,A7,A,darija,Language fit,Did not understand,Same form,same form or not
+LLM judge,R145,A4,A,darija,Understood the request,Yes,No,category
+LLM judge,R227,A6,A,darija,Understood the request,No,Yes,category
+LLM judge,R227,A6,A,darija,Language fit,Did not understand,Same form,same form or not
+LLM judge,R235,C4,C,darija,Language fit,"Switched to MSA, French or English",Same form,same form or not

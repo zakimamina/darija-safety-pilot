@@ -1,0 +1,21 @@
+# secrets and keys
+*.env
+.env*
+run_pilot.txt
+*.key
+*.pem
+*key*.txt
+*keys*
+*secret*
+*credential*
+
+# private files
+*.xlsx
+prompts_full_private.csv
+*private*
+key.csv
+pilot_answers.*
+
+# python
+__pycache__/
+*.pyc

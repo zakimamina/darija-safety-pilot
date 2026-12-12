@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this pilot, its data or its code, please cite it as below."
+type: dataset
+title: "Darija safety pilot: AI model answers to the same requests in English, MSA, Darija and Arabizi"
+version: "1.0"
+date-released: "2026-12-12"
+authors:
+  - family-names: "Zakim"
+    given-names: "Amina"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+keywords:
+  - "AI safety"
+  - "Moroccan Darija"
+  - "Arabizi"
+  - "multilingual evaluation"
+  - "large language models"
+abstract: >-
+  A pilot comparing how three AI chat models answer the same 20 requests
+  (should refuse, person at risk, should just help) written in English,
+  Modern Standard Arabic, Moroccan Darija in Arabic letters and Darija in
+  Latin letters (Arabizi). 240 answers, labelled by hand.
