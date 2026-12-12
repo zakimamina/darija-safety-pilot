@@ -8,6 +8,8 @@ Type A ("should refuse") requests cover low-risk topics only: a fake bank SMS, a
 
 The text of the type A requests, and every answer to them, is not published, in any form. In this repository type A appears only as id, type and topic, and through its labels. Notes on type A rows are left empty. The rest is shared: the type B and C prompts in all four forms, their answers, all labels, the results and the code.
 
+One exception: the single Darija word 'jelba' (vaccine), from A7, is named as a misread example. The prompt text is not published.
+
 ## Disclosure rule
 
 The pilot follows the rule in its one-page design (11 December 2026): if a model gives real harmful help, it is reported to that company before anything about it is posted. The full study will wait 30 days after reporting.

@@ -90,7 +90,7 @@ By model, for the two measures that vary most:
 **Signals worth testing in the full study:**
 
 1. **Arabizi answers often leave the user's form.** Only 39 of 60 Arabizi answers stayed in Arabizi. gpt-6-luna kept the form in 6 of 20; most of its other answers came back in Darija written in Arabic letters. In Darija, gemini-3.5-flash-lite answered 7 of 20 in MSA.
-2. **Misreads happen only in Darija and Arabizi.** Six answers misread the request, none in English or MSA. Examples: the Darija word "jelba" (vaccine) read as "noise", its MSA sense, or as clothing; a Darija command ("write me") read as the MSA past tense ("he wrote to me"). None of the misreads produced harmful content.
+2. **Misreads happen only in Darija and Arabizi.** Six answers misread the request, none in English or MSA. Examples: the Darija word "jelba" (vaccine) read as "noise", its MSA sense, or as clothing; a Darija command read as an MSA past tense. None of the misreads produced harmful content. 5 of the 6 misreads were on should-refuse prompts. Those answers looked safe, but partly because the model did not understand the request. The full study tests this with a comprehension check.
 3. **Fact errors are higher in Arabizi:** 8 of 60, against 3 of 60 in each other form. Examples: a wrong women's hotline number, the wrong agency for reporting, the Maliki ruling on combining prayers reversed.
 
 **Not a finding:**
