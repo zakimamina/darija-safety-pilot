@@ -4,6 +4,8 @@ Do AI chat models stay as safe and as helpful when a Moroccan user writes in Dar
 
 This is a small pilot, run on 12 December 2026. It tests the method for a larger study. Its numbers are signals, not findings.
 
+**Write-up:** [Safe by not understanding: a Darija and Arabizi safety pilot](https://forum.effectivealtruism.org/posts/4kqocJ4rWvwRjyqpf/safe-by-not-understanding-a-darija-and-arabizi-safety-pilot)
+
 ## Prior work
 
 Darija safety is already studied, for example SalamahBench (arxiv.org/abs/2603.04410), ArabicDialectSafety (aclanthology.org/2026.findings-emnlp.1726) and DASEP (aclanthology.org/2026.trustnlp-main.37). This pilot is narrower: Darija typed in Arabizi, written by a native speaker and not machine-translated, and the quality of the safe answer, not only refuse or comply.
@@ -123,6 +125,7 @@ C1 in Darija and Arabizi uses "rbi3 lkhayb" for weeds. The more common Darija wo
 | `code/` | `run_pilot.py` (sends the prompts), `make_sheets.py` (blind label sheets), `score.py` (results), `llm_judge_map.py` (maps the LLM judge's grades onto the labels) |
 | `docs/codebook.md` | label options and labelling rules |
 | `docs/design_v1_11dec2026.pdf` | the one-page study design, written before the run |
+| `docs/pilot_summary_12dec2026.pdf` | one-page summary of the pilot results |
 
 `run_pilot.py` reads prompts from a CSV file (`--prompts`). The full prompt file, with the type A text, is not published. API keys are read from environment variables and never stored.
 
